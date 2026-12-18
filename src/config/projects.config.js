@@ -1,9 +1,9 @@
 const projectsData = [
   {
     id: 4,
-    title: "Watowatch",
+    title: "Watch Trailers",
     description:
-      "TV show and movie discovery app with live search suggestions, genre filters, streaming availability and an in-app trailer player.",
+      "TV show and movie trailer watching app with live search suggestions, genre filters, streaming availability and an in-app trailer player.",
     technologies: [
       "React.js",
       "TypeScript",
@@ -12,8 +12,8 @@ const projectsData = [
       "The Movie Database API",
       "Vite",
     ],
-    codeLink: "https://github.com/Arbaaz-Kagdi/tv-show-website",
-    liveLink: "https://trailersearch.vercel.app/",
+    codeLink: "https://github.com/Arbaaz-Kagdi/watch-trailers",
+    liveLink: "https://watchtrailers.vercel.app/",
     image: "/images/trailer-dashboard.png",
   },
   // {

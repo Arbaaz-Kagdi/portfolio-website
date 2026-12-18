@@ -36,12 +36,12 @@ A responsive personal portfolio for **Arbaaz Kagdi**, Frontend / Fullstack Devel
 
 ## Featured Project
 
-### Watowatch (TV Show and Movie Advisor)
+### Watch Trailers
 
 TV show and movie discovery app with live search suggestions, genre filters, streaming availability and an in-app trailer player.
 
-- Live demo: https://trailersearch.vercel.app/
-- Source code: https://github.com/Arbaaz-Kagdi/tv-show-website
+- Live demo: https://watchtrailers.vercel.app/
+- Source code: https://github.com/Arbaaz-Kagdi/watch-trailers
 - Stack: React, TypeScript, Tailwind CSS, React Router, Axios, The Movie Database API, Vite
 
 ## Getting Started
