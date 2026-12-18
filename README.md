@@ -38,7 +38,7 @@ A responsive personal portfolio for **Arbaaz Kagdi**, Frontend / Fullstack Devel
 
 ### Watch Trailers
 
-TV show and movie discovery app with live search suggestions, genre filters, streaming availability and an in-app trailer player.
+TV show and movie trailer watching app with live search suggestions, genre filters, streaming availability and an in-app trailer player.
 
 - Live demo: https://watchtrailers.vercel.app/
 - Source code: https://github.com/Arbaaz-Kagdi/watch-trailers
