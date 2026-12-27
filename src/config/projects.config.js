@@ -16,6 +16,16 @@ const projectsData = [
     liveLink: "https://watchtrailers.vercel.app/",
     image: "/images/trailer-dashboard.png",
   },
+  {
+    id: 5,
+    title: "Account Ledger",
+    description:
+      "A full-stack account ledger for managing multiple accounts, recording credits and debits, checking balances, and reviewing transaction history.",
+    technologies: ["React", "Node.js", "Express", "SQLite", "Turso", "Vercel"],
+    codeLink: "https://github.com/Arbaaz-Kagdi/account-ledger",
+    liveLink: "https://accountledgerweb.vercel.app/",
+    image: "/images/account-ledger.png",
+  },
   // {
   //   id: 5,
   //   title: "Project Kanban",
